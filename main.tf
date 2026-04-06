@@ -1,7 +1,7 @@
 resource "aws_eks_cluster" "this" {
   name = var.cluster_name
   role_arn = aws_iam_role.cluster_role.arn
-  bootstrap_self_managed_addons = false
+  bootstrap_self_managed_addons = true
 
   vpc_config {
     endpoint_private_access   = var.endpoint_private_access
